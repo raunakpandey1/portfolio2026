@@ -1458,3 +1458,81 @@ kbd {
     border-radius: 6px;
     border: 1px solid var(--border-light);
 }
+
+/* Open source contributions */
+#open-source {
+    margin-bottom: 40px;
+}
+
+.oss-item {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.oss-item:last-child {
+    border-bottom: none;
+}
+
+.oss-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 10px;
+}
+
+.oss-repo {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.oss-repo:hover {
+    color: var(--accent-blue);
+}
+
+.oss-pr {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13.5px;
+    color: var(--accent-blue);
+    text-decoration: none;
+}
+
+.oss-pr:hover {
+    text-decoration: underline;
+}
+
+.oss-status {
+    font-size: 12px;
+    padding: 1px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--border-light);
+    color: var(--text-muted);
+}
+
+.oss-merged {
+    color: #8250df;
+    border-color: rgba(130, 80, 223, 0.35);
+    background: rgba(130, 80, 223, 0.08);
+}
+
+html.dark-theme .oss-merged {
+    color: #b991ff;
+    border-color: rgba(185, 145, 255, 0.35);
+    background: rgba(185, 145, 255, 0.1);
+}
+
+.oss-desc {
+    margin-top: 4px;
+    color: var(--text-secondary);
+    font-size: 15.5px;
+    line-height: 1.6;
+}
+
+.oss-note {
+    font-size: 13px;
+    color: var(--text-accent);
+    margin-left: 4px;
+    white-space: nowrap;
+}

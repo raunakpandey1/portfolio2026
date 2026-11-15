@@ -65,6 +65,8 @@
 
   <div id="history" class="container"></div>
 
+  <div id="open-source" class="container"></div>
+
   <div class="writing-section">
     <div class="container" id="writingContainer"></div>
   </div>
@@ -175,6 +177,23 @@
         </div>
       `).join('');
 
+      const oss = siteContent.openSource;
+      if (oss && oss.items && oss.items.length) {
+        document.getElementById('open-source').innerHTML = `
+          <div class="ctitle">${oss.title}${oss.summary ? `<span class="ctitle-note">${oss.summary}</span>` : ''}</div>
+          ${oss.items.map(item => `
+            <div class="oss-item">
+              <div class="oss-head">
+                <a class="oss-repo" href="https://github.com/${item.repo}" target="_blank" rel="noopener">${item.repo}</a>
+                <a class="oss-pr" href="${item.url}" target="_blank" rel="noopener">#${item.pr}</a>
+                ${item.status ? `<span class="oss-status oss-${item.status}">${item.status === 'merged' ? '✓ merged' : item.status}</span>` : ''}
+              </div>
+              <div class="oss-desc">${item.description}${item.note ? ` <span class="oss-note">${item.note}</span>` : ''}</div>
+            </div>
+          `).join('')}
+        `;
+      }
+
       const writingContainer = document.getElementById('writingContainer');
       const mediumArticles = siteContent.writing.articles || [];
 
@@ -282,7 +301,7 @@
 
       // Sections are filled in now, so they can be observed. Then honour any
       // #hash in the URL, which pointed at an element that didn't exist yet.
-      if (window.Site) Site.reveal('.entry, .project, .pub, .misc-item, .skill-group, .now-list li, #contact');
+      if (window.Site) Site.reveal('.entry, .oss-item, .project, .pub, .misc-item, .skill-group, .now-list li, #contact');
       if (location.hash) {
         const target = document.getElementById(location.hash.slice(1));
         if (target) target.scrollIntoView();

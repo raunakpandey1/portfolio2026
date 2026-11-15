@@ -76,6 +76,7 @@
             section('Now', 'now', 'fa-bolt'),
             section('Skills', 'skills', 'fa-layer-group'),
             section('Experience', 'history', 'fa-briefcase'),
+            section('Open source', 'open-source', 'fa-code-pull-request'),
             section('Writing', 'writingContainer', 'fa-pen-nib'),
             section('Projects', 'pet-projects', 'fa-flask'),
             section('Publications', 'publicationsContainer', 'fa-book'),
