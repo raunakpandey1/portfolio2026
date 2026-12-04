@@ -292,6 +292,15 @@
         "detailedDescription": "eBay car part titles are short, messy and full of abbreviations: OEM codes, sizes, random casing. This project turns raw German titles into structured entities, which helps with better search, cleaner product attributes, and smarter cataloging and recommendations. (Jul - Oct 2025)<br/><br/><strong>Data:</strong> about 2M unlabeled German motor-vehicle part titles, plus 9K hand-labeled samples with token-level entity tags.<br/><br/><strong>How:</strong><ul><li>Cleaned up whitespace, special characters, German abbreviations and casing, with rules for units (mm, inch), part numbers and OEM codes</li><li>Converted the labels to the BIOES scheme (Begin, Inside, Outside, End, Single)</li><li>Fine-tuned FacebookAI/xlm-roberta-large as a token classifier with token-level cross-entropy</li></ul><strong>Result:</strong> 0.869172 weighted F0.2. The metric uses beta = 0.2, so precision matters much more than recall. Better to be right than to guess.<br/><br/><strong>Stack:</strong> Python · PyTorch · Hugging Face Transformers · XLM-RoBERTa"
       },
       {
+        "name": "PairPrep",
+        "category": "software",
+        "url": "https://github.com/raunakpandey1/pairprep",
+        "demo": "https://pairprepmock.vercel.app",
+        "image": "assets/projects/pairprep.jpg",
+        "description": "is an open-source platform for mock coding interviews. Create a room, share a 6-character code, and solve a problem together in a real-time shared editor. Built with Next.js, TypeScript, Rust (Axum), Yjs and PostgreSQL.",
+        "detailedDescription": "PairPrep is an open-source workspace for practicing coding interviews with a friend. No account needed to start.<br/><br/><img class=\"modal-img\" src=\"assets/projects/pairprep-home.jpg\" alt=\"PairPrep home page: practice coding interviews together\" loading=\"lazy\"/><strong>What it does:</strong><ul><li>Create a room and share its 6-character code or link</li><li>Work through a problem together in a real-time shared editor</li><li>Pick from a built-in problem bank with full statements, examples and constraints, or write your own</li><li>Guests can host or join without an account</li><li>Both people can review the finished interview afterwards, and an account keeps sessions in your history</li></ul><strong>How it's built:</strong> a Next.js and React frontend with the Monaco editor, synced live with Yjs CRDTs over WebSockets to a Rust API (Axum, yrs). PostgreSQL stores rooms and sessions, with Argon2 password hashing, rate limiting, and Playwright end-to-end tests. Deployed on Vercel and Render. MIT licensed, and open to contributions.<br/><br/><strong>Stack:</strong> Next.js · React · TypeScript · Rust · Axum · Yjs · PostgreSQL · Docker"
+      },
+      {
         "name": "Medstore",
         "url": "https://github.com/raunakpandey1/Medstore-mern",
         "demo": "https://medstore.onrender.com/",
