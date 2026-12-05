@@ -44,7 +44,7 @@
     "title": "about",
     "paragraphs": [
       "I'm a software engineer and researcher. I build intelligent AI systems, from automating the software development lifecycle (SDLC) to making teaching and learning smoother for professors and students. Basically, I make machines do the boring work so humans don't have to.",
-      "Now I'm doing my Master's in Computer Science (Research) at the <a href=\"https://www.buffalo.edu/\">University at Buffalo - SUNY</a>, pursuing supervised research under <a href=\"https://cse.buffalo.edu/~jsyuan/\">Prof. Junsong Yuan</a> (Chair, CSE) on human motion generation. Basically, I teach computers how people move. They keep giving humans three knees. I tried blockchain once, then agentic AI and LLMs showed up and I never looked back. Lately I've been fixing bugs in open source, with 5 merged PRs across Spring Boot, Adobe's React Spectrum, Microsoft's VS Code language server and LiteLLM.",
+      "Now I'm doing my Master's in Computer Science (Research) at the <a href=\"https://www.buffalo.edu/\">University at Buffalo - SUNY</a>, pursuing supervised research under <a href=\"https://cse.buffalo.edu/~jsyuan/\">Prof. Junsong Yuan</a> (Chair, CSE) on human motion generation. Basically, I teach computers how people move. They keep giving humans three knees. I tried blockchain once, then agentic AI and LLMs showed up and I never looked back. Lately I've been fixing bugs in open source, with 11 merged PRs across 9 projects, including Spring Boot, Adobe's React Spectrum, Microsoft's VS Code language server, PostHog, Dify and LiteLLM.",
       "Off the keyboard: badminton and cricket. Same energy, worse aim. Say hi at <a href=\"mailto:rpandey3@buffalo.edu\">rpandey3@buffalo.edu</a> or <a href=\"mailto:pandeyraunak1007@gmail.com\">pandeyraunak1007@gmail.com</a>."
     ]
   },
@@ -183,43 +183,86 @@
   },
   "openSource": {
     "title": "open source",
-    "summary": "5 merged PRs across 4 projects",
+    "summary": "11 merged PRs across 9 projects",
     "items": [
+      {
+        "repo": "langgenius/dify",
+        "pr": 47565,
+        "url": "https://github.com/langgenius/dify/pull/47565",
+        "description": "Rejected malformed evaluation CSV uploads that could silently merge multiple rows.",
+        "status": "merged"
+      },
+      {
+        "repo": "spring-projects/spring-boot",
+        "pr": 52992,
+        "url": "https://github.com/spring-projects/spring-boot/pull/52992",
+        "description": "Fixed stack trace truncation at the configured maximum length, including exact fits and short limits.",
+        "status": "merged"
+      },
+      {
+        "repo": "PostHog/posthog",
+        "pr": 145657,
+        "url": "https://github.com/PostHog/posthog/pull/145657",
+        "description": "Preserved embedded Anthropic tool calls in traces when the top-level call list was empty.",
+        "status": "merged",
+        "note": "Landed from my PR #144339"
+      },
+      {
+        "repo": "braintrustdata/braintrust-sdk-python",
+        "pr": 1210,
+        "url": "https://github.com/braintrustdata/braintrust-sdk-python/pull/1210",
+        "description": "Preserved Git commit and branch metadata for repository paths with trailing spaces.",
+        "status": "merged"
+      },
+      {
+        "repo": "lancedb/lancedb",
+        "pr": 5296,
+        "url": "https://github.com/lancedb/lancedb/pull/5296",
+        "description": "Skipped null text in Jina reranking while keeping result mapping and scores intact.",
+        "status": "merged"
+      },
+      {
+        "repo": "browserbase/stagehand",
+        "pr": 3586,
+        "url": "https://github.com/browserbase/stagehand/pull/3586",
+        "description": "Fixed browse open for bare bracketed IPv6 addresses by applying the right HTTP or HTTPS scheme.",
+        "status": "merged",
+        "note": "Landed from my PR #3583"
+      },
       {
         "repo": "spring-projects/spring-boot",
         "pr": 52557,
         "url": "https://github.com/spring-projects/spring-boot/pull/52557",
-        "description": "Fixed a Duration-to-microseconds overflow.",
-        "note": "Ships in Spring Boot 4.0.10",
-        "status": "merged"
+        "description": "Fixed overflow when converting large Java Duration values to microseconds.",
+        "status": "merged",
+        "note": "Ships in Spring Boot 4.0.10"
       },
       {
         "repo": "spring-projects/spring-boot",
         "pr": 52625,
         "url": "https://github.com/spring-projects/spring-boot/pull/52625",
-        "description": "Fixed mis-parsed PostgreSQL JDBC URLs in Docker Compose.",
-        "note": "Ships in Spring Boot 4.0.10",
-        "status": "merged"
-      },
-      {
-        "repo": "microsoft/vscode-languageserver-node",
-        "pr": 1943,
-        "url": "https://github.com/microsoft/vscode-languageserver-node/pull/1943",
-        "description": "Fixed a TypeScript LRU cache returning the wrong delete result for falsy values.",
+        "description": "Encoded PostgreSQL database names correctly in Docker Compose JDBC URLs.",
         "status": "merged"
       },
       {
         "repo": "adobe/react-spectrum",
         "pr": 10908,
         "url": "https://github.com/adobe/react-spectrum/pull/10908",
-        "description": "Fixed stale React tree state when a parent key is falsy.",
+        "description": "Fixed stale React tree state when parent keys are 0 or an empty string.",
+        "status": "merged"
+      },
+      {
+        "repo": "microsoft/vscode-languageserver-node",
+        "pr": 1943,
+        "url": "https://github.com/microsoft/vscode-languageserver-node/pull/1943",
+        "description": "Corrected TypeScript LinkedMap and LRUCache delete results for falsy values.",
         "status": "merged"
       },
       {
         "repo": "BerriAI/litellm",
         "pr": 49806,
         "url": "https://github.com/BerriAI/litellm/pull/49806",
-        "description": "Restored audio transcription duration for PathLike uploads in a Python LLM gateway.",
+        "description": "Restored audio transcription duration for Python PathLike multipart uploads.",
         "status": "merged"
       }
     ]
